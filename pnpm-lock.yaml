@@ -61,8 +61,8 @@ importers:
         specifier: 2.6.10
         version: 2.6.10
       '@clerk/backend':
-        specifier: 3.35.0
-        version: 3.35.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 3.35.1
+        version: 3.35.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@commitlint/cli':
         specifier: ^21.3.0
         version: 21.3.0(conventional-commits-parser@7.1.5)(typescript@7.0.2)
@@ -373,8 +373,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@clerk/backend@3.35.0':
-    resolution: {integrity: sha512-wYqTuiCeL9ChWkhEAMPpcb1NmhAFlPW/CUCff0MqyXY0DVWWUlVmvdYgzroZN2ek5rePYPPD1Ztuc1QYpwQydA==}
+  '@clerk/backend@3.35.1':
+    resolution: {integrity: sha512-023lIczf4iwralH7QVkT0Mf0fRl+/YgaJ//malLp42k+7CuUE1vIA3qmLFqKQzqKGaa+Thw744woaxmiGi/aVA==}
     engines: {node: '>=20.9.0'}
 
   '@clerk/backend@3.39.0':
@@ -3557,7 +3557,7 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.10':
     optional: true
 
-  '@clerk/backend@3.35.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@clerk/backend@3.35.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@clerk/shared': 4.53.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       standardwebhooks: 1.4.2
