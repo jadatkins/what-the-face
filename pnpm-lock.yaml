@@ -61,8 +61,8 @@ importers:
         specifier: 2.6.10
         version: 2.6.10
       '@clerk/backend':
-        specifier: 3.35.1
-        version: 3.35.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 3.36.0
+        version: 3.36.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@commitlint/cli':
         specifier: ^21.3.0
         version: 21.3.0(conventional-commits-parser@7.1.5)(typescript@7.0.2)
@@ -394,8 +394,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@clerk/backend@3.35.1':
-    resolution: {integrity: sha512-023lIczf4iwralH7QVkT0Mf0fRl+/YgaJ//malLp42k+7CuUE1vIA3qmLFqKQzqKGaa+Thw744woaxmiGi/aVA==}
+  '@clerk/backend@3.36.0':
+    resolution: {integrity: sha512-M0hdKNZflm2L6FtZ0aRyZIRypxVtnfuMQV44Y9/m8riyznpFrPCf02gNCOITthHzepChzFx4XuVOG5QHVLmFgw==}
     engines: {node: '>=20.9.0'}
 
   '@clerk/backend@3.39.0':
@@ -426,6 +426,18 @@ packages:
 
   '@clerk/shared@4.53.3':
     resolution: {integrity: sha512-L4g4gKD+PL2IqJX5Oh3ANRVo6MBQuWXT3PW2KJ9Qd5JWxGhRfBBy1v8X4byTTVTlpFsWhgbyQSz6Eg6u0Gcg5w==}
+    engines: {node: '>=20.9.0'}
+    peerDependencies:
+      react: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
+      react-dom: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
+    peerDependenciesMeta:
+      react:
+        optional: true
+      react-dom:
+        optional: true
+
+  '@clerk/shared@4.54.0':
+    resolution: {integrity: sha512-uflr/4Swji2j8AQqgqcr1l9QlrxuVyU2/zZdc6E8IZmpDBY9Hw9kWieHhfmy0dDrpfV/P+3cz61VkoO65KcvOA==}
     engines: {node: '>=20.9.0'}
     peerDependencies:
       react: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
@@ -3640,9 +3652,9 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.10':
     optional: true
 
-  '@clerk/backend@3.35.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@clerk/backend@3.36.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@clerk/shared': 4.53.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@clerk/shared': 4.54.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       standardwebhooks: 1.4.2
     transitivePeerDependencies:
       - react
@@ -3650,7 +3662,7 @@ snapshots:
 
   '@clerk/backend@3.39.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@clerk/shared': 4.53.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@clerk/shared': 4.54.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       standardwebhooks: 1.4.2
     transitivePeerDependencies:
       - react
@@ -3658,7 +3670,7 @@ snapshots:
 
   '@clerk/mosaic@0.21.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@clerk/shared': 4.53.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@clerk/shared': 4.54.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@floating-ui/react': 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -3676,11 +3688,21 @@ snapshots:
   '@clerk/react@6.22.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@clerk/mosaic': 0.21.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@clerk/shared': 4.53.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@clerk/shared': 4.54.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
   '@clerk/shared@4.53.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@tanstack/query-core': 5.108.7
+      dequal: 2.0.3
+      glob-to-regexp: 0.4.1
+      js-cookie: 3.0.8
+    optionalDependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@clerk/shared@4.54.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@tanstack/query-core': 5.108.7
       dequal: 2.0.3
