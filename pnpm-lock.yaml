@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@clerk/react-router':
-        specifier: ^3.7.22
-        version: 3.7.22(react-dom@19.3.1(react@19.3.1))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: ^3.7.23
+        version: 3.7.23(react-dom@19.3.1(react@19.3.1))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@dotenvx/dotenvx':
         specifier: ^2.38.2
         version: 2.38.2
@@ -334,8 +334,8 @@ packages:
       react: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
       react-dom: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
 
-  '@clerk/react-router@3.7.22':
-    resolution: {integrity: sha512-JIRfPOd+iMo7WUxXS0q33UYVOV03BhqYm/JHhPBHkM/QipJKOfkOSdMkyzNKsTtE1BD4tbobjhgDDIFZ9PDEig==}
+  '@clerk/react-router@3.7.23':
+    resolution: {integrity: sha512-VPv/9ujvPDpgh214SLdA7/nrrKzvFSQIzEivMVB9pTLegeyc6mDe3JlcWpVw+85WfO5lA7m82mhqHjjHd8+FCg==}
     engines: {node: '>=20.9.0'}
     peerDependencies:
       react: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
@@ -3507,7 +3507,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@clerk/react-router@3.7.22(react-dom@19.3.1(react@19.3.1))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@clerk/react-router@3.7.23(react-dom@19.3.1(react@19.3.1))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@clerk/backend': 3.41.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@clerk/react': 6.22.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
